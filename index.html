@@ -8,15 +8,25 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --crema: #F5F0E8;
-    --arena: #E8DFC8;
-    --terra: #B8956A;
-    --terra-dark: #8C6B47;
-    --carbon: #1A1814;
-    --gris: #5A5550;
-    --gris-claro: #9A948E;
-    --blanco: #FDFAF5;
-    --acento: #C4956A;
+    --black-main: #050402;
+    --black-soft: #0A0906;
+    --brown-dark: #1C1409;
+    --bronze-dark: #3B2B16;
+    --gold-dark: #6E4C26;
+    --gold-main: #B68B4C;
+    --gold-light: #C99D60;
+    --cream-gold: #E0CFB1;
+    --text-soft: #F3DFB8;
+
+    --crema: var(--black-soft);
+    --arena: var(--bronze-dark);
+    --terra: var(--gold-main);
+    --terra-dark: var(--gold-dark);
+    --carbon: var(--text-soft);
+    --gris: rgba(224,207,177,0.76);
+    --gris-claro: rgba(224,207,177,0.52);
+    --blanco: var(--black-main);
+    --acento: var(--gold-light);
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -601,6 +611,291 @@
   }
   .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
 
+  /* ── PREMIUM BRAND THEME ── */
+  body {
+    background:
+      radial-gradient(circle at 50% 0%, rgba(182,139,76,0.16), transparent 34rem),
+      linear-gradient(180deg, var(--black-main) 0%, var(--black-soft) 42%, var(--black-main) 100%);
+    color: var(--text-soft);
+  }
+  nav {
+    background: rgba(5,4,2,0.9);
+    border-bottom: 1px solid rgba(182,139,76,0.22);
+    box-shadow: 0 10px 38px rgba(0,0,0,0.35);
+  }
+  .nav-logo { color: var(--text-soft); }
+  .nav-logo span { color: var(--gold-light); }
+  .nav-links a { color: rgba(224,207,177,0.74); }
+  .nav-links a:hover { color: var(--gold-light); }
+  .nav-cta,
+  .btn-primary,
+  .form-submit {
+    background: linear-gradient(135deg, var(--gold-light), var(--gold-main) 45%, var(--gold-dark));
+    color: var(--black-main) !important;
+    border: 1px solid rgba(224,207,177,0.34);
+    box-shadow: 0 12px 34px rgba(182,139,76,0.2);
+  }
+  .nav-cta:hover,
+  .btn-primary:hover,
+  .form-submit:hover {
+    background: linear-gradient(135deg, var(--cream-gold), var(--gold-main));
+    color: var(--black-main) !important;
+    box-shadow: 0 16px 42px rgba(182,139,76,0.28);
+  }
+  .btn-secondary {
+    border: 1px solid rgba(182,139,76,0.75);
+    color: var(--cream-gold);
+    background: rgba(182,139,76,0.04);
+  }
+  .btn-secondary:hover {
+    background: rgba(182,139,76,0.13);
+    color: var(--text-soft);
+    border-color: var(--gold-light);
+  }
+  .hero {
+    background:
+      radial-gradient(circle at 70% 22%, rgba(201,157,96,0.2), transparent 28rem),
+      linear-gradient(135deg, var(--black-main), var(--black-soft) 52%, var(--brown-dark));
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(182,139,76,0.07) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(182,139,76,0.045) 1px, transparent 1px);
+    background-size: 120px 120px;
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,0.5), transparent 75%);
+  }
+  .hero-badge {
+    background: rgba(182,139,76,0.1);
+    color: var(--cream-gold);
+    border: 1px solid rgba(182,139,76,0.26);
+  }
+  .hero h1,
+  .section-title,
+  .servicios .section-title,
+  .contacto .section-title,
+  .bonos-title,
+  .faq-q,
+  .ubic-name,
+  .srv-title,
+  .form-title,
+  .perfil-visual-name,
+  .footer-brand-name {
+    color: var(--text-soft);
+    text-shadow: 0 0 26px rgba(182,139,76,0.1);
+  }
+  .hero h1 em,
+  .section-title em { color: var(--gold-light); }
+  .hero-desc,
+  .indicado-text p,
+  .precios-intro,
+  .perfil-text p,
+  .faq-a,
+  .contacto-desc,
+  .ubic-addr,
+  .horario-note p,
+  .regalo-desc {
+    color: rgba(224,207,177,0.76);
+  }
+  .hero-stats {
+    border-top: 1px solid rgba(182,139,76,0.24);
+  }
+  .stat-num,
+  .precio-amount,
+  .bono-price { color: var(--gold-light); }
+  .stat-label,
+  .precio-card-label,
+  .bonos-sub,
+  .bono-detail,
+  .ubic-extra { color: rgba(224,207,177,0.5); }
+  .hero-right {
+    background: var(--black-soft);
+    padding: 16px;
+  }
+  .hero-img-wrap {
+    inset: 16px;
+    border: 1px solid rgba(182,139,76,0.26);
+    background:
+      radial-gradient(circle at 50% 28%, rgba(201,157,96,0.28), transparent 16rem),
+      linear-gradient(145deg, var(--brown-dark), var(--bronze-dark) 48%, var(--black-main));
+    box-shadow: inset 0 0 80px rgba(0,0,0,0.55), 0 30px 80px rgba(0,0,0,0.4);
+  }
+  .hero-photo-title { color: rgba(224,207,177,0.72); }
+  .hero-circle { border-color: rgba(224,207,177,0.15); }
+  .hero-circle-2 { border-color: rgba(182,139,76,0.24); }
+  .strip {
+    background: var(--black-main);
+    border-top: 1px solid rgba(182,139,76,0.18);
+    border-bottom: 1px solid rgba(182,139,76,0.18);
+  }
+  .strip-item { color: rgba(224,207,177,0.76); }
+  .strip-dot,
+  .section-tag,
+  .srv-tag,
+  .footer-col-title,
+  .legal-mini h2 { color: var(--gold-light); }
+  .section-tag::before { background: var(--gold-light); }
+  .indicado,
+  .precios,
+  .perfil {
+    background: linear-gradient(180deg, var(--black-soft), var(--black-main));
+  }
+  .servicios,
+  .contacto {
+    background: linear-gradient(180deg, var(--black-main), var(--brown-dark));
+  }
+  .ubicaciones,
+  .faq {
+    background: linear-gradient(180deg, var(--brown-dark), var(--black-soft));
+  }
+  .ind-card,
+  .precio-card,
+  .ubic-card,
+  .faq-item,
+  .servicio-card,
+  .horario-note,
+  .contact-method,
+  .contacto-form,
+  .regalo-panel {
+    background: linear-gradient(145deg, rgba(28,20,9,0.92), rgba(10,9,6,0.96));
+    border: 1px solid rgba(182,139,76,0.24);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.26);
+  }
+  .ind-card { border-left-color: var(--gold-main); }
+  .ind-card-title,
+  .precio-card-time,
+  .bono-name,
+  .horario-note h3,
+  .perfil-features li { color: var(--text-soft); }
+  .ind-card-desc,
+  .srv-desc { color: rgba(224,207,177,0.62); }
+  .servicio-card:hover,
+  .contact-method:hover,
+  .ubic-card:hover {
+    background: linear-gradient(145deg, rgba(59,43,22,0.86), rgba(10,9,6,0.96));
+    border-color: rgba(201,157,96,0.46);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.34);
+  }
+  .servicios-intro {
+    color: rgba(224,207,177,0.72);
+  }
+  .precio-card.featured {
+    background: linear-gradient(135deg, var(--gold-main), var(--gold-dark));
+    border-color: rgba(224,207,177,0.32);
+    color: var(--black-main);
+  }
+  .precio-card.featured .precio-card-label,
+  .precio-card.featured .precio-card-time,
+  .precio-card.featured .precio-amount { color: var(--black-main); }
+  .precio-badge {
+    background: rgba(5,4,2,0.32);
+    color: var(--text-soft);
+  }
+  .bono-item,
+  .ubic-extra {
+    border-color: rgba(182,139,76,0.18);
+  }
+  .domicilio-note {
+    background: rgba(182,139,76,0.1);
+    border: 1px solid rgba(182,139,76,0.24);
+    color: rgba(224,207,177,0.76);
+  }
+  .domicilio-note strong { color: var(--cream-gold); }
+  .perfil-visual {
+    background:
+      radial-gradient(circle at 50% 25%, rgba(201,157,96,0.34), transparent 16rem),
+      linear-gradient(135deg, var(--bronze-dark), var(--black-main));
+    border: 1px solid rgba(182,139,76,0.28);
+    box-shadow: inset 0 0 70px rgba(0,0,0,0.42);
+  }
+  .perfil-visual-badge {
+    background: rgba(182,139,76,0.12);
+    border: 1px solid rgba(182,139,76,0.25);
+    color: var(--text-soft);
+  }
+  .feat-dot { background: var(--gold-light); }
+  .contact-method-icon {
+    background: rgba(182,139,76,0.12);
+    border: 1px solid rgba(182,139,76,0.22);
+  }
+  .form-input,
+  .form-textarea,
+  .form-select {
+    background: rgba(5,4,2,0.72);
+    border: 1px solid rgba(182,139,76,0.24);
+    color: var(--text-soft);
+  }
+  .form-input:focus,
+  .form-textarea:focus,
+  .form-select:focus {
+    border-color: var(--gold-light);
+    box-shadow: 0 0 0 3px rgba(182,139,76,0.12);
+  }
+  .form-select option { background: var(--black-main); color: var(--text-soft); }
+  footer,
+  .footer-bottom,
+  .legal-mini {
+    background: var(--black-main);
+    border-color: rgba(182,139,76,0.15);
+  }
+  .footer-links a,
+  .footer-brand-desc,
+  .footer-copy,
+  .legal-mini { color: rgba(224,207,177,0.48); }
+  .footer-links a:hover { color: var(--text-soft); }
+
+  /* ── BONO REGALO ── */
+  .regalo {
+    background:
+      radial-gradient(circle at 78% 20%, rgba(201,157,96,0.18), transparent 28rem),
+      linear-gradient(135deg, var(--black-main), var(--brown-dark));
+    display: grid;
+    grid-template-columns: minmax(0, 0.86fr) minmax(320px, 1.14fr);
+    gap: 56px;
+    align-items: center;
+    border-top: 1px solid rgba(182,139,76,0.16);
+    border-bottom: 1px solid rgba(182,139,76,0.16);
+  }
+  .regalo-panel {
+    padding: 44px;
+    position: relative;
+    overflow: hidden;
+  }
+  .regalo-panel::before {
+    content: '';
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(182,139,76,0.16);
+    pointer-events: none;
+  }
+  .regalo-panel > * { position: relative; z-index: 1; }
+  .regalo-desc {
+    font-size: 1rem;
+    line-height: 1.85;
+    margin: 22px 0 32px;
+    max-width: 560px;
+  }
+  .regalo .btn-primary {
+    text-align: center;
+    justify-content: center;
+  }
+  .regalo-visual {
+    margin: 0;
+    border: 1px solid rgba(201,157,96,0.32);
+    background: var(--black-main);
+    box-shadow: 0 30px 90px rgba(0,0,0,0.38);
+    overflow: hidden;
+  }
+  .regalo-visual img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
   /* ── ANIMATIONS ── */
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(30px); }
@@ -626,6 +921,8 @@
     .indicado { grid-template-columns: 1fr; gap: 40px; }
     .servicios-grid { grid-template-columns: 1fr 1fr; }
     .precios-wrap { grid-template-columns: 1fr; }
+    .regalo { grid-template-columns: 1fr; gap: 32px; }
+    .regalo-panel { padding: 34px 28px; }
     .ubic-grid { grid-template-columns: 1fr; }
     .perfil { grid-template-columns: 1fr; }
     .faq-grid { grid-template-columns: 1fr; }
@@ -652,6 +949,10 @@
       width: 100%;
       max-width: 330px;
     }
+    .regalo > * { width: 100%; max-width: 330px; }
+    .regalo-panel { padding: 30px 22px; }
+    .regalo-panel::before { inset: 12px; }
+    .regalo .btn-primary { font-size: 0.84rem; padding-left: 18px; padding-right: 18px; }
     .ind-card, .servicio-card, .faq-item, .ubic-card { min-width: 0; width: 100%; }
     .section-title, p, .srv-desc, .ind-card-desc, .faq-a { overflow-wrap: break-word; }
     .servicios-grid { grid-template-columns: 1fr; }
@@ -669,6 +970,7 @@
     <li><a href="#indicado">Tratamientos</a></li>
     <li><a href="#servicios">Técnicas</a></li>
     <li><a href="#precios">Precios</a></li>
+    <li><a href="#bono-regalo">Bono regalo</a></li>
     <li><a href="#ubicaciones">Ubicación</a></li>
     <li><a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20cita." target="_blank" class="nav-cta">Reservar cita</a></li>
   </ul>
@@ -900,6 +1202,19 @@
   </div>
 </section>
 
+<!-- BONO REGALO -->
+<section class="regalo" id="bono-regalo">
+  <div class="regalo-panel">
+    <div class="section-tag">Detalle premium</div>
+    <h2 class="section-title">Bono regalo Masajista Manu</h2>
+    <p class="regalo-desc">Regala una experiencia de bienestar personalizada. Un detalle diferente para cuidar cuerpo, mente y equilibrio, con sesiones adaptadas a cada persona y siempre con cita previa.</p>
+    <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20bono%20regalo." target="_blank" class="btn-primary">Consultar bono por WhatsApp</a>
+  </div>
+  <figure class="regalo-visual">
+    <img src="masajista-manu-imagen-corporativa.png" alt="Imagen corporativa de Manuel Domínguez Masajista Manu">
+  </figure>
+</section>
+
 <!-- UBICACIONES -->
 <section class="ubicaciones" id="ubicaciones">
   <div class="section-tag">Dónde encontrarme</div>
@@ -1061,6 +1376,7 @@
       <li><a href="#servicios">Shiatsu</a></li>
       <li><a href="#servicios">Reiki</a></li>
       <li><a href="#servicios">Tui-Na</a></li>
+      <li><a href="#bono-regalo">Bono regalo</a></li>
     </ul>
   </div>
   <div>
