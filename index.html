@@ -31,7 +31,7 @@
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; background: var(--black-main); }
 
   body {
     font-family: 'Outfit', sans-serif;
@@ -85,8 +85,44 @@
   }
   .hero-left {
     display: flex; flex-direction: column; justify-content: center;
-    padding: 80px 60px 80px 80px;
+    padding: 96px 60px 72px 80px;
     position: relative; z-index: 2;
+  }
+  .hero-brand-lockup {
+    display: flex; align-items: center; gap: 14px;
+    margin-bottom: 22px;
+  }
+  .hero-logo-mark {
+    width: 58px; height: 58px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 600;
+    color: var(--black-main);
+    background: radial-gradient(circle at 32% 24%, var(--cream-gold), var(--gold-light) 42%, var(--gold-dark));
+    border: 1px solid rgba(224,207,177,0.55);
+    box-shadow: 0 12px 34px rgba(182,139,76,0.22), inset 0 0 0 2px rgba(5,4,2,0.18);
+  }
+  .hero-brand-text {
+    display: flex; flex-direction: column; gap: 2px;
+    letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  .hero-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-soft); font-size: 1.05rem; letter-spacing: 0.08em;
+    text-transform: none;
+  }
+  .hero-brand-role {
+    color: rgba(224,207,177,0.54); font-size: 0.65rem; font-weight: 500;
+  }
+  .hero-brand-image {
+    width: min(100%, 440px);
+    margin: 0 0 28px;
+    border: 1px solid rgba(201,157,96,0.34);
+    background: var(--black-main);
+    box-shadow: 0 22px 60px rgba(0,0,0,0.36), 0 0 42px rgba(182,139,76,0.08);
+    overflow: hidden;
+  }
+  .hero-brand-image img {
+    display: block; width: 100%; height: auto; object-fit: contain;
   }
   .hero-badge {
     display: inline-flex; align-items: center; gap: 8px;
@@ -109,7 +145,7 @@
   }
   .hero-desc {
     font-size: 1rem; line-height: 1.75; color: var(--gris);
-    max-width: 440px; margin-bottom: 44px;
+    max-width: 520px; margin-bottom: 34px;
     font-weight: 300;
   }
   .hero-btns {
@@ -131,8 +167,8 @@
   }
   .btn-secondary:hover { background: var(--terra); color: white; transform: translateY(-2px); }
   .hero-stats {
-    display: flex; gap: 40px; margin-top: 60px;
-    padding-top: 40px; border-top: 1px solid var(--arena);
+    display: flex; gap: 34px; margin-top: 42px;
+    padding-top: 30px; border-top: 1px solid var(--arena);
   }
   .stat-num {
     font-family: 'Cormorant Garamond', serif;
@@ -266,7 +302,14 @@
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .ind-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(184,149,106,0.15); }
-  .ind-card-icon { font-size: 1.6rem; margin-bottom: 10px; }
+  .ind-card-icon {
+    width: 42px; height: 42px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    margin-bottom: 14px; color: var(--gold-light);
+    border: 1px solid rgba(182,139,76,0.32);
+    background: rgba(182,139,76,0.08);
+    font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 600;
+  }
   .ind-card-title {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.1rem; font-weight: 600;
@@ -419,7 +462,14 @@
     content: ''; position: absolute; top: 0; left: 0;
     width: 4px; height: 100%; background: var(--terra);
   }
-  .ubic-icon { font-size: 2rem; margin-bottom: 16px; }
+  .ubic-icon {
+    width: 46px; height: 46px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    margin-bottom: 18px; color: var(--gold-light);
+    border: 1px solid rgba(182,139,76,0.32);
+    background: rgba(182,139,76,0.08);
+    font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 600;
+  }
   .ubic-name {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.5rem; font-weight: 600;
@@ -518,7 +568,8 @@
   .contact-method-icon {
     width: 44px; height: 44px; border-radius: 50%;
     background: rgba(184,149,106,0.15); display: flex;
-    align-items: center; justify-content: center; font-size: 1.2rem;
+    align-items: center; justify-content: center; font-size: 0.72rem;
+    letter-spacing: 0.08em; color: var(--gold-light); font-weight: 600;
     flex-shrink: 0;
   }
   .contact-method-label {
@@ -672,6 +723,9 @@
     background: rgba(182,139,76,0.1);
     color: var(--cream-gold);
     border: 1px solid rgba(182,139,76,0.26);
+  }
+  .hero-brand-image {
+    border-radius: 2px;
   }
   .hero h1,
   .section-title,
@@ -882,18 +936,26 @@
     text-align: center;
     justify-content: center;
   }
-  .regalo-visual {
-    margin: 0;
-    border: 1px solid rgba(201,157,96,0.32);
-    background: var(--black-main);
-    box-shadow: 0 30px 90px rgba(0,0,0,0.38);
-    overflow: hidden;
+  .regalo-details {
+    display: grid;
+    gap: 18px;
   }
-  .regalo-visual img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
+  .regalo-detail {
+    background: linear-gradient(145deg, rgba(28,20,9,0.88), rgba(5,4,2,0.92));
+    border: 1px solid rgba(182,139,76,0.22);
+    padding: 26px 28px;
+    box-shadow: 0 22px 54px rgba(0,0,0,0.24);
+  }
+  .regalo-detail-title {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-soft);
+    font-size: 1.35rem;
+    margin-bottom: 8px;
+  }
+  .regalo-detail p {
+    color: rgba(224,207,177,0.66);
+    font-size: 0.9rem;
+    line-height: 1.7;
   }
 
   /* ── ANIMATIONS ── */
@@ -916,8 +978,8 @@
     .nav-links { display: none; }
     section { padding: 70px 24px; }
     .hero { grid-template-columns: 1fr; min-height: auto; padding-left: 0; padding-right: 0; }
-    .hero-left { padding: 100px 24px 60px; width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
-    .hero-right { min-height: 320px; }
+    .hero-left { padding: 96px 24px 64px; width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
+    .hero-right { display: none; }
     .indicado { grid-template-columns: 1fr; gap: 40px; }
     .servicios-grid { grid-template-columns: 1fr 1fr; }
     .precios-wrap { grid-template-columns: 1fr; }
@@ -934,11 +996,21 @@
   }
   @media (max-width: 600px) {
     body { padding-bottom: 72px; }
-    .hero h1 { font-size: clamp(2.35rem, 11vw, 3rem); }
-    .hero h1, .hero-desc, .hero-btns { width: calc(100vw - 64px); max-width: 330px; }
-    .hero-desc { margin-bottom: 32px; }
+    nav { padding: 16px 20px; }
+    .nav-logo { font-size: 1.05rem; }
+    section { padding: 64px 20px; }
+    .hero-left { padding: 88px 20px 58px; }
+    .hero-brand-lockup { margin-bottom: 18px; }
+    .hero-logo-mark { width: 50px; height: 50px; font-size: 1.75rem; }
+    .hero-brand-name { font-size: 1rem; }
+    .hero-brand-role { font-size: 0.62rem; }
+    .hero-brand-image { width: 100%; max-width: 350px; margin-bottom: 22px; }
+    .hero-badge { max-width: 100%; white-space: normal; line-height: 1.4; }
+    .hero h1 { font-size: clamp(2.25rem, 10.4vw, 2.9rem); }
+    .hero h1, .hero-desc, .hero-btns, .hero-brand-lockup, .hero-brand-image, .hero-badge { width: 100%; max-width: 350px; }
+    .hero-desc { margin-bottom: 30px; }
     .hero-btns a { width: 100%; justify-content: center; text-align: center; }
-    .hero-stats { flex-direction: column; margin-top: 40px; padding-top: 28px; gap: 18px; }
+    .hero-stats { width: 100%; max-width: 350px; flex-direction: column; margin-top: 38px; padding-top: 26px; gap: 18px; }
     .precio-card, .bono-item { align-items: flex-start; gap: 16px; }
     .precio-card { padding: 24px 20px; }
     .precio-amount { white-space: nowrap; font-size: 2rem; }
@@ -947,9 +1019,9 @@
     .indicado-cards { grid-template-columns: 1fr; }
     section > *, .ind-card, .servicio-card, .faq-item, .ubic-card, .precio-card, .bono-item {
       width: 100%;
-      max-width: 330px;
+      max-width: 350px;
     }
-    .regalo > * { width: 100%; max-width: 330px; }
+    .regalo > * { width: 100%; max-width: 350px; }
     .regalo-panel { padding: 30px 22px; }
     .regalo-panel::before { inset: 12px; }
     .regalo .btn-primary { font-size: 0.84rem; padding-left: 18px; padding-right: 18px; }
@@ -979,6 +1051,16 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-left">
+    <div class="hero-brand-lockup">
+      <div class="hero-logo-mark">M</div>
+      <div class="hero-brand-text">
+        <div class="hero-brand-name">Manuel Domínguez</div>
+        <div class="hero-brand-role">Masajista Manu</div>
+      </div>
+    </div>
+    <figure class="hero-brand-image">
+      <img src="masajista-manu-imagen-corporativa.png" alt="Imagen corporativa de Manuel Domínguez Masajista Manu">
+    </figure>
     <div class="hero-badge">Barcelona · Sagrada Família · Maresme</div>
     <h1>Masajes para<br>aliviar tensión y<br><em>recuperar equilibrio</em></h1>
     <p class="hero-desc">Sesiones de quiromasaje, masaje deportivo, técnicas orientales y terapias energéticas adaptadas a cada persona. Atención en Barcelona, Alella/Masnou y servicio a domicilio.</p>
@@ -1054,22 +1136,22 @@
   </div>
   <div class="indicado-cards">
     <div class="ind-card">
-      <div class="ind-card-icon">💪</div>
+      <div class="ind-card-icon">F</div>
       <div class="ind-card-title">Físico &amp; Muscular</div>
       <div class="ind-card-desc">Contracturas, tensiones y descarga muscular tras deporte o trabajo.</div>
     </div>
     <div class="ind-card">
-      <div class="ind-card-icon">🧠</div>
+      <div class="ind-card-icon">M</div>
       <div class="ind-card-title">Mental &amp; Emocional</div>
       <div class="ind-card-desc">Estrés, nerviosismo, cansancio y necesidad de desconexión.</div>
     </div>
     <div class="ind-card">
-      <div class="ind-card-icon">⚡</div>
+      <div class="ind-card-icon">E</div>
       <div class="ind-card-title">Energético</div>
       <div class="ind-card-desc">Sesiones energéticas orientadas a la relajación y el equilibrio personal.</div>
     </div>
     <div class="ind-card">
-      <div class="ind-card-icon">🏃</div>
+      <div class="ind-card-icon">D</div>
       <div class="ind-card-title">Deportivo</div>
       <div class="ind-card-desc">Descarga, preparación y cuidado muscular ligado al entrenamiento.</div>
     </div>
@@ -1210,9 +1292,16 @@
     <p class="regalo-desc">Regala una experiencia de bienestar personalizada. Un detalle diferente para cuidar cuerpo, mente y equilibrio, con sesiones adaptadas a cada persona y siempre con cita previa.</p>
     <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20bono%20regalo." target="_blank" class="btn-primary">Consultar bono por WhatsApp</a>
   </div>
-  <figure class="regalo-visual">
-    <img src="masajista-manu-imagen-corporativa.png" alt="Imagen corporativa de Manuel Domínguez Masajista Manu">
-  </figure>
+  <div class="regalo-details" aria-label="Detalles del bono regalo">
+    <div class="regalo-detail">
+      <div class="regalo-detail-title">Atención personalizada</div>
+      <p>La sesión se adapta a la persona que recibe el regalo y se confirma siempre por disponibilidad.</p>
+    </div>
+    <div class="regalo-detail">
+      <div class="regalo-detail-title">Solo con cita previa</div>
+      <p>Manu confirma horario, zona de atención y modalidad antes de cerrar la cita.</p>
+    </div>
+  </div>
 </section>
 
 <!-- UBICACIONES -->
@@ -1221,13 +1310,13 @@
   <h2 class="section-title">Dos zonas de atención,<br><em>Barcelona y Maresme</em></h2>
   <div class="ubic-grid">
     <div class="ubic-card">
-      <div class="ubic-icon">🌊</div>
+      <div class="ubic-icon">AM</div>
       <div class="ubic-name">Alella / Masnou</div>
       <div class="ubic-addr">Zona Alella / Masnou<br>Maresme</div>
       <div class="ubic-extra">Disponible a domicilio en la zona (+10 €)</div>
     </div>
     <div class="ubic-card">
-      <div class="ubic-icon">🏛️</div>
+      <div class="ubic-icon">BCN</div>
       <div class="ubic-name">Barcelona / Sagrada Família</div>
       <div class="ubic-addr">Carrer Sardenya 326, entresuelo 3<br>08025 Barcelona<br><a href="http://www.centresagradafamilia.com" target="_blank" style="color:var(--terra); font-size:0.82rem;">centresagradafamilia.com</a></div>
       <div class="ubic-extra">Servicio a domicilio en Barcelona disponible (+20 €)</div>
@@ -1299,21 +1388,21 @@
     <p class="contacto-desc">Cuéntame qué necesitas y buscamos la sesión que más te convenga. Solo con cita previa y horario variable según disponibilidad.</p>
     <div class="contacto-methods">
       <a href="tel:600756686" class="contact-method">
-        <div class="contact-method-icon">📞</div>
+        <div class="contact-method-icon">TEL</div>
         <div>
           <div class="contact-method-label">Teléfono</div>
           <div class="contact-method-value">600 756 686</div>
         </div>
       </a>
       <a href="mailto:masajistamanu@gmail.com" class="contact-method">
-        <div class="contact-method-icon">✉️</div>
+        <div class="contact-method-icon">@</div>
         <div>
           <div class="contact-method-label">Email</div>
           <div class="contact-method-value">masajistamanu@gmail.com</div>
         </div>
       </a>
       <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20sesi%C3%B3n." target="_blank" class="contact-method">
-        <div class="contact-method-icon">💬</div>
+        <div class="contact-method-icon">WA</div>
         <div>
           <div class="contact-method-label">WhatsApp</div>
           <div class="contact-method-value">Escríbeme directamente</div>
