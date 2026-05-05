@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masajista en Barcelona y Maresme | Masajista Manu</title>
+<meta name="description" content="Masajista profesional en Barcelona, Sagrada Família, Alella y Masnou. Quiromasaje, masaje deportivo, tailandés, Reiki, Shiatsu y terapias energéticas. Reserva cita.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --crema: #F5F0E8;
+    --arena: #E8DFC8;
+    --terra: #B8956A;
+    --terra-dark: #8C6B47;
+    --carbon: #1A1814;
+    --gris: #5A5550;
+    --gris-claro: #9A948E;
+    --blanco: #FDFAF5;
+    --acento: #C4956A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--blanco);
+    color: var(--carbon);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(253,250,245,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(184,149,106,0.15);
+    transition: padding 0.3s;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--carbon);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--terra); }
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none; color: var(--gris); font-size: 0.85rem;
+    font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--terra); }
+  .nav-cta {
+    background: var(--terra); color: white !important;
+    padding: 10px 22px; border-radius: 2px;
+    font-size: 0.8rem !important; letter-spacing: 0.1em;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--terra-dark) !important; color: white !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    padding-top: 80px;
+    position: relative; overflow: hidden;
+  }
+  .hero-left {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 80px 60px 80px 80px;
+    position: relative; z-index: 2;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--arena); color: var(--terra-dark);
+    padding: 7px 16px; border-radius: 100px;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.08em;
+    text-transform: uppercase; margin-bottom: 32px;
+    width: fit-content;
+  }
+  .hero-badge::before { content: '✦'; font-size: 0.6rem; }
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5vw, 5.5rem);
+    font-weight: 300; line-height: 1.05;
+    color: var(--carbon); margin-bottom: 24px;
+  }
+  .hero h1 em {
+    font-style: italic; color: var(--terra);
+    display: block;
+  }
+  .hero-desc {
+    font-size: 1rem; line-height: 1.75; color: var(--gris);
+    max-width: 440px; margin-bottom: 44px;
+    font-weight: 300;
+  }
+  .hero-btns {
+    display: flex; gap: 16px; flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--terra); color: white;
+    padding: 15px 34px; border-radius: 2px;
+    text-decoration: none; font-size: 0.9rem; font-weight: 500;
+    letter-spacing: 0.05em; transition: all 0.25s;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary:hover { background: var(--terra-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(184,149,106,0.35); }
+  .btn-secondary {
+    border: 1.5px solid var(--terra); color: var(--terra);
+    padding: 15px 34px; border-radius: 2px;
+    text-decoration: none; font-size: 0.9rem; font-weight: 500;
+    letter-spacing: 0.05em; transition: all 0.25s;
+  }
+  .btn-secondary:hover { background: var(--terra); color: white; transform: translateY(-2px); }
+  .hero-stats {
+    display: flex; gap: 40px; margin-top: 60px;
+    padding-top: 40px; border-top: 1px solid var(--arena);
+  }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem; font-weight: 600; color: var(--terra);
+    line-height: 1;
+  }
+  .stat-label {
+    font-size: 0.78rem; color: var(--gris-claro); font-weight: 400;
+    text-transform: uppercase; letter-spacing: 0.07em;
+    margin-top: 6px;
+  }
+
+  .hero-right {
+    position: relative; overflow: hidden;
+    background: var(--arena);
+  }
+  .hero-img-wrap {
+    position: absolute; inset: 0;
+    background: linear-gradient(135deg, #C4A882 0%, #8C6B47 50%, #5C3D1E 100%);
+  }
+  .hero-img-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(26,24,20,0.4) 100%);
+  }
+  .hero-photo-text {
+    position: absolute; bottom: 50px; left: 50%; transform: translateX(-50%);
+    text-align: center; color: white; z-index: 2;
+  }
+  .hero-photo-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; font-weight: 300; letter-spacing: 0.1em;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+  }
+  .hero-photo-title {
+    font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(255,255,255,0.7); margin-top: 4px;
+  }
+
+  /* decorative SVG pattern in hero-right */
+  .hero-pattern {
+    position: absolute; inset: 0; z-index: 1; opacity: 0.08;
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 30px,
+      rgba(255,255,255,0.3) 30px,
+      rgba(255,255,255,0.3) 31px
+    );
+  }
+  .hero-circle {
+    position: absolute; width: 500px; height: 500px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+  }
+  .hero-circle-2 {
+    width: 320px; height: 320px;
+    border: 2px solid rgba(255,255,255,0.2);
+  }
+
+  /* ── STRIP ── */
+  .strip {
+    background: var(--carbon); padding: 18px 0;
+    overflow: hidden; white-space: nowrap;
+  }
+  .strip-inner {
+    display: inline-flex; gap: 0; animation: marquee 22s linear infinite;
+  }
+  .strip-item {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem; color: var(--arena); font-style: italic;
+    padding: 0 30px; letter-spacing: 0.05em;
+  }
+  .strip-dot {
+    color: var(--terra); font-size: 0.6rem; align-self: center;
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  /* ── SECTION SHARED ── */
+  section { padding: 100px 80px; }
+  .section-tag {
+    font-size: 0.72rem; font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--terra);
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 20px;
+  }
+  .section-tag::before {
+    content: ''; display: block; width: 30px; height: 1.5px;
+    background: var(--terra);
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2.2rem, 3.5vw, 3.8rem);
+    font-weight: 300; line-height: 1.15;
+    color: var(--carbon); margin-bottom: 20px;
+  }
+  .section-title em { font-style: italic; color: var(--terra); }
+
+  /* ── CUANDO INDICADO ── */
+  .indicado {
+    background: var(--crema);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+    align-items: center;
+  }
+  .indicado-text p {
+    font-size: 1rem; line-height: 1.85; color: var(--gris); font-weight: 300;
+    margin-bottom: 24px;
+  }
+  .indicado-list {
+    list-style: none; display: flex; flex-direction: column; gap: 12px;
+    margin-top: 8px;
+  }
+  .indicado-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: 0.9rem; color: var(--gris); line-height: 1.5;
+  }
+  .indicado-list li::before {
+    content: '◆'; color: var(--terra); font-size: 0.5rem;
+    margin-top: 5px; flex-shrink: 0;
+  }
+  .indicado-cards {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 16px;
+  }
+  .ind-card {
+    background: white; padding: 28px 24px; border-radius: 4px;
+    border-left: 3px solid var(--terra);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .ind-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(184,149,106,0.15); }
+  .ind-card-icon { font-size: 1.6rem; margin-bottom: 10px; }
+  .ind-card-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem; font-weight: 600;
+    color: var(--carbon); margin-bottom: 6px;
+  }
+  .ind-card-desc { font-size: 0.82rem; color: var(--gris-claro); line-height: 1.6; }
+
+  /* ── SERVICIOS ── */
+  .servicios { background: var(--carbon); }
+  .servicios .section-title { color: var(--crema); }
+  .servicios .section-tag { color: var(--terra); }
+  .servicios .section-tag::before { background: var(--terra); }
+  .servicios-intro {
+    font-size: 1rem; color: rgba(245,240,232,0.65); font-weight: 300;
+    line-height: 1.8; max-width: 600px; margin-bottom: 60px;
+  }
+  .servicios-grid {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px;
+    margin-top: 20px;
+  }
+  .servicio-card {
+    background: rgba(255,255,255,0.04);
+    padding: 36px 28px; border: 1px solid rgba(255,255,255,0.06);
+    transition: all 0.3s; cursor: default; position: relative;
+    overflow: hidden;
+  }
+  .servicio-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0;
+    height: 2px; background: var(--terra); transform: scaleX(0);
+    transition: transform 0.3s; transform-origin: left;
+  }
+  .servicio-card:hover::after { transform: scaleX(1); }
+  .servicio-card:hover { background: rgba(184,149,106,0.1); }
+  .srv-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem; font-weight: 300; color: rgba(184,149,106,0.25);
+    line-height: 1; margin-bottom: 16px;
+  }
+  .srv-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem; font-weight: 600;
+    color: var(--crema); margin-bottom: 12px;
+  }
+  .srv-desc {
+    font-size: 0.82rem; color: rgba(245,240,232,0.5);
+    line-height: 1.7; font-weight: 300;
+  }
+  .srv-tag {
+    display: inline-block; margin-top: 16px;
+    font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--terra); border: 1px solid rgba(184,149,106,0.4);
+    padding: 4px 10px; border-radius: 100px;
+  }
+
+  /* ── PRECIOS ── */
+  .precios { background: var(--blanco); }
+  .precios-intro {
+    font-size: 1rem; color: var(--gris); font-weight: 300;
+    line-height: 1.8; max-width: 600px; margin-bottom: 60px;
+  }
+  .precios-wrap {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
+  }
+  .precio-cards { display: flex; flex-direction: column; gap: 16px; }
+  .precio-card {
+    border: 1px solid var(--arena); border-radius: 4px;
+    padding: 28px 32px; display: flex; justify-content: space-between;
+    align-items: center; transition: all 0.25s; position: relative;
+    overflow: hidden;
+  }
+  .precio-card.featured {
+    background: var(--terra); border-color: var(--terra); color: white;
+  }
+  .precio-card:not(.featured):hover {
+    border-color: var(--terra); box-shadow: 0 8px 24px rgba(184,149,106,0.12);
+    transform: translateX(6px);
+  }
+  .precio-card-label {
+    font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gris-claro); margin-bottom: 4px;
+  }
+  .precio-card.featured .precio-card-label { color: rgba(255,255,255,0.7); }
+  .precio-card-time {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 600; color: var(--carbon);
+  }
+  .precio-card.featured .precio-card-time { color: white; }
+  .precio-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.4rem; font-weight: 600; color: var(--terra);
+    line-height: 1;
+  }
+  .precio-card.featured .precio-amount { color: white; }
+  .precio-amount span { font-size: 1rem; font-weight: 300; }
+  .precio-badge {
+    position: absolute; top: 12px; right: 12px;
+    background: rgba(255,255,255,0.25); color: white;
+    font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 3px 10px; border-radius: 100px;
+  }
+
+  .bonos-section { }
+  .bonos-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; font-weight: 300;
+    color: var(--carbon); margin-bottom: 8px;
+  }
+  .bonos-sub {
+    font-size: 0.85rem; color: var(--gris-claro); margin-bottom: 28px;
+  }
+  .bono-item {
+    padding: 20px 0; border-bottom: 1px solid var(--arena);
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .bono-item:last-child { border-bottom: none; }
+  .bono-name { font-size: 0.9rem; color: var(--carbon); font-weight: 500; }
+  .bono-detail { font-size: 0.78rem; color: var(--gris-claro); margin-top: 2px; }
+  .bono-price {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.6rem; font-weight: 600; color: var(--terra);
+  }
+  .domicilio-note {
+    background: var(--arena); border-radius: 4px; padding: 20px 24px;
+    margin-top: 40px; font-size: 0.85rem; color: var(--gris); line-height: 1.7;
+  }
+  .domicilio-note strong { color: var(--terra-dark); }
+
+  .horario-note {
+    background: var(--crema); border: 1px solid var(--arena); border-radius: 4px;
+    padding: 24px 28px; margin-top: 36px;
+  }
+  .horario-note h3 {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.45rem;
+    font-weight: 600; color: var(--carbon); margin-bottom: 10px;
+  }
+  .horario-note p {
+    font-size: 0.88rem; color: var(--gris); line-height: 1.75; font-weight: 300;
+  }
+
+  /* ── UBICACIONES ── */
+  .ubicaciones { background: var(--crema); }
+  .ubic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 50px; }
+  .ubic-card {
+    background: white; border-radius: 4px; padding: 36px 32px;
+    border: 1px solid var(--arena); transition: all 0.25s;
+    position: relative; overflow: hidden;
+  }
+  .ubic-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(184,149,106,0.12); }
+  .ubic-card::before {
+    content: ''; position: absolute; top: 0; left: 0;
+    width: 4px; height: 100%; background: var(--terra);
+  }
+  .ubic-icon { font-size: 2rem; margin-bottom: 16px; }
+  .ubic-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem; font-weight: 600;
+    color: var(--carbon); margin-bottom: 8px;
+  }
+  .ubic-addr { font-size: 0.88rem; color: var(--gris); line-height: 1.7; }
+  .ubic-extra {
+    display: inline-block; margin-top: 16px;
+    font-size: 0.75rem; color: var(--gris-claro); letter-spacing: 0.05em;
+    border-top: 1px solid var(--arena); padding-top: 12px; width: 100%;
+  }
+
+  /* ── PERFIL ── */
+  .perfil {
+    background: var(--blanco);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+  }
+  .perfil-visual {
+    background: linear-gradient(135deg, var(--arena) 0%, var(--terra) 100%);
+    border-radius: 4px; min-height: 500px; position: relative;
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+  }
+  .perfil-visual-inner { text-align: center; color: white; z-index: 2; position: relative; padding: 40px; }
+  .perfil-visual-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem; font-weight: 300; letter-spacing: 0.05em;
+    text-shadow: 0 2px 30px rgba(0,0,0,0.3); margin-bottom: 8px;
+  }
+  .perfil-visual-role {
+    font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: rgba(255,255,255,0.75);
+  }
+  .perfil-visual-badge {
+    display: inline-block; margin-top: 24px;
+    background: rgba(255,255,255,0.15); backdrop-filter: blur(10px);
+    padding: 12px 24px; border-radius: 100px;
+    font-size: 0.85rem; color: white; letter-spacing: 0.05em;
+  }
+  .perfil-visual-pattern {
+    position: absolute; inset: 0; opacity: 0.06;
+    background-image: radial-gradient(circle, white 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .perfil-text .section-tag { margin-top: 0; }
+  .perfil-text p {
+    font-size: 0.97rem; color: var(--gris); line-height: 1.85; font-weight: 300;
+    margin-bottom: 20px;
+  }
+  .perfil-features {
+    list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 32px;
+  }
+  .perfil-features li {
+    display: flex; align-items: center; gap: 14px;
+    font-size: 0.9rem; color: var(--carbon); font-weight: 500;
+  }
+  .feat-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--terra); flex-shrink: 0;
+  }
+
+  /* ── FAQ ── */
+  .faq { background: var(--crema); }
+  .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 50px; }
+  .faq-item {
+    background: white; border-radius: 4px; padding: 28px 28px;
+    border: 1px solid var(--arena);
+  }
+  .faq-q {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem; font-weight: 600;
+    color: var(--carbon); margin-bottom: 12px; line-height: 1.3;
+  }
+  .faq-a { font-size: 0.88rem; color: var(--gris); line-height: 1.75; font-weight: 300; }
+
+  /* ── CONTACTO ── */
+  .contacto {
+    background: var(--carbon); color: var(--crema);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;
+  }
+  .contacto .section-title { color: var(--crema); }
+  .contacto .section-tag { color: var(--terra); }
+  .contacto .section-tag::before { background: var(--terra); }
+  .contacto-desc {
+    font-size: 0.97rem; color: rgba(245,240,232,0.6); font-weight: 300;
+    line-height: 1.85; margin-bottom: 44px;
+  }
+  .contacto-methods { display: flex; flex-direction: column; gap: 16px; }
+  .contact-method {
+    display: flex; align-items: center; gap: 20px;
+    padding: 20px 24px; border-radius: 4px;
+    border: 1px solid rgba(255,255,255,0.08);
+    text-decoration: none; color: var(--crema);
+    transition: all 0.25s;
+  }
+  .contact-method:hover { border-color: var(--terra); background: rgba(184,149,106,0.1); }
+  .contact-method-icon {
+    width: 44px; height: 44px; border-radius: 50%;
+    background: rgba(184,149,106,0.15); display: flex;
+    align-items: center; justify-content: center; font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+  .contact-method-label {
+    font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--terra); margin-bottom: 4px;
+  }
+  .contact-method-value { font-size: 0.95rem; font-weight: 500; }
+
+  .contacto-form { }
+  .form-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem; font-weight: 300;
+    color: var(--crema); margin-bottom: 28px;
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .form-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+  .form-label {
+    font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase;
+    color: rgba(245,240,232,0.5);
+  }
+  .form-input, .form-textarea, .form-select {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 2px; padding: 13px 16px; color: var(--crema);
+    font-family: 'Outfit', sans-serif; font-size: 0.9rem; font-weight: 300;
+    transition: border-color 0.2s; outline: none; width: 100%;
+  }
+  .form-input::placeholder, .form-textarea::placeholder { color: rgba(245,240,232,0.25); }
+  .form-input:focus, .form-textarea:focus, .form-select:focus {
+    border-color: var(--terra);
+  }
+  .form-select option { background: var(--carbon); color: var(--crema); }
+  .form-textarea { resize: vertical; min-height: 100px; }
+  .form-submit {
+    width: 100%; background: var(--terra); color: white; border: none;
+    padding: 16px; border-radius: 2px; font-size: 0.9rem; font-weight: 500;
+    letter-spacing: 0.06em; cursor: pointer; transition: all 0.25s;
+    font-family: 'Outfit', sans-serif; margin-top: 8px;
+  }
+  .form-submit:hover { background: var(--terra-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(184,149,106,0.3); }
+  .form-note { font-size: 0.75rem; color: rgba(245,240,232,0.35); text-align: center; margin-top: 12px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0F0E0B; padding: 50px 80px;
+    display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 40px; border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .footer-brand-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem; font-weight: 600; color: var(--crema);
+    margin-bottom: 12px;
+  }
+  .footer-brand-name span { color: var(--terra); }
+  .footer-brand-desc {
+    font-size: 0.82rem; color: rgba(245,240,232,0.4); line-height: 1.8; font-weight: 300;
+  }
+  .footer-col-title {
+    font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--terra); margin-bottom: 20px;
+  }
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-links a {
+    text-decoration: none; color: rgba(245,240,232,0.5); font-size: 0.85rem;
+    font-weight: 300; transition: color 0.2s;
+  }
+  .footer-links a:hover { color: var(--crema); }
+  .footer-bottom {
+    background: #0F0E0B; padding: 20px 80px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.04);
+  }
+  .footer-copy { font-size: 0.78rem; color: rgba(245,240,232,0.25); }
+  .legal-mini {
+    background: #0F0E0B; color: rgba(245,240,232,0.35);
+    padding: 0 80px 28px; display: grid; grid-template-columns: 1fr 1fr;
+    gap: 40px; font-size: 0.76rem; line-height: 1.7; font-weight: 300;
+  }
+  .legal-mini h2 {
+    font-size: 0.72rem; letter-spacing: 0.15em; text-transform: uppercase;
+    color: var(--terra); margin-bottom: 8px; font-family: 'Outfit', sans-serif;
+  }
+
+  /* ── WA FLOTANTE ── */
+  .wa-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 200;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: #25D366; display: flex; align-items: center; justify-content: center;
+    text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    transition: all 0.25s; font-size: 1.5rem;
+  }
+  .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .hero-left > * {
+    animation: none;
+  }
+  .hero-badge { animation-delay: 0.1s; }
+  .hero h1 { animation-delay: 0.25s; }
+  .hero-desc { animation-delay: 0.4s; }
+  .hero-btns { animation-delay: 0.55s; }
+  .hero-stats { animation-delay: 0.7s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    section { padding: 70px 24px; }
+    .hero { grid-template-columns: 1fr; min-height: auto; padding-left: 0; padding-right: 0; }
+    .hero-left { padding: 100px 24px 60px; width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
+    .hero-right { min-height: 320px; }
+    .indicado { grid-template-columns: 1fr; gap: 40px; }
+    .servicios-grid { grid-template-columns: 1fr 1fr; }
+    .precios-wrap { grid-template-columns: 1fr; }
+    .ubic-grid { grid-template-columns: 1fr; }
+    .perfil { grid-template-columns: 1fr; }
+    .faq-grid { grid-template-columns: 1fr; }
+    .contacto { grid-template-columns: 1fr; }
+    footer { grid-template-columns: 1fr 1fr; gap: 40px; padding: 50px 24px; }
+    .footer-bottom { padding: 20px 24px; flex-direction: column; gap: 10px; }
+    .legal-mini { grid-template-columns: 1fr; padding: 0 24px 28px; gap: 20px; }
+    .hero-stats { gap: 24px; }
+  }
+  @media (max-width: 600px) {
+    body { padding-bottom: 72px; }
+    .hero h1 { font-size: clamp(2.35rem, 11vw, 3rem); }
+    .hero h1, .hero-desc, .hero-btns { width: calc(100vw - 64px); max-width: 330px; }
+    .hero-desc { margin-bottom: 32px; }
+    .hero-btns a { width: 100%; justify-content: center; text-align: center; }
+    .hero-stats { flex-direction: column; margin-top: 40px; padding-top: 28px; gap: 18px; }
+    .precio-card, .bono-item { align-items: flex-start; gap: 16px; }
+    .precio-card { padding: 24px 20px; }
+    .precio-amount { white-space: nowrap; font-size: 2rem; }
+    .bono-price { white-space: nowrap; }
+    .wa-float { bottom: 18px; right: 18px; width: 52px; height: 52px; }
+    .indicado-cards { grid-template-columns: 1fr; }
+    section > *, .ind-card, .servicio-card, .faq-item, .ubic-card, .precio-card, .bono-item {
+      width: 100%;
+      max-width: 330px;
+    }
+    .ind-card, .servicio-card, .faq-item, .ubic-card { min-width: 0; width: 100%; }
+    .section-title, p, .srv-desc, .ind-card-desc, .faq-a { overflow-wrap: break-word; }
+    .servicios-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    footer { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Masajista <span>Manu</span></a>
+  <ul class="nav-links">
+    <li><a href="#indicado">Tratamientos</a></li>
+    <li><a href="#servicios">Técnicas</a></li>
+    <li><a href="#precios">Precios</a></li>
+    <li><a href="#ubicaciones">Ubicación</a></li>
+    <li><a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20cita." target="_blank" class="nav-cta">Reservar cita</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-badge">Barcelona · Sagrada Família · Maresme</div>
+    <h1>Masajes para<br>aliviar tensión y<br><em>recuperar equilibrio</em></h1>
+    <p class="hero-desc">Sesiones de quiromasaje, masaje deportivo, técnicas orientales y terapias energéticas adaptadas a cada persona. Atención en Barcelona, Alella/Masnou y servicio a domicilio.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20cita." target="_blank" class="btn-primary">Reservar por WhatsApp</a>
+      <a href="#precios" class="btn-secondary">Ver servicios y precios</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div>
+        <div class="stat-num">8</div>
+        <div class="stat-label">Técnicas especializadas</div>
+      </div>
+      <div>
+        <div class="stat-num">2</div>
+        <div class="stat-label">2 zonas de atención</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <div class="hero-pattern"></div>
+      <div class="hero-circle"></div>
+      <div class="hero-circle hero-circle-2"></div>
+      <div class="hero-img-overlay"></div>
+      <div class="hero-photo-text">
+        <div class="hero-photo-name">Manuel Domínguez</div>
+        <div class="hero-photo-title">Atención personalizada</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-inner">
+    <span class="strip-item">Quiromasaje</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Masaje Deportivo</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Masaje Tailandés</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Shiatsu</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Reiki</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Tui-Na</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Balance Neuro Energético</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Reequilibrio Energético</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Quiromasaje</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Masaje Deportivo</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Masaje Tailandés</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Shiatsu</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Reiki</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Tui-Na</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Balance Neuro Energético</span><span class="strip-dot">✦</span>
+    <span class="strip-item">Reequilibrio Energético</span><span class="strip-dot">✦</span>
+  </div>
+</div>
+
+<!-- ¿CUÁNDO ESTÁ INDICADO? -->
+<section class="indicado" id="indicado">
+  <div class="indicado-text">
+    <div class="section-tag">Sintoniza contigo</div>
+    <h2 class="section-title">¿Cuándo puede <em>ayudarte</em> un masaje?</h2>
+    <p>El masaje puede ayudar cuando buscas aliviar tensión física, muscular o derivada de la actividad laboral o deportiva. Cada sesión se adapta a tu estado, tu ritmo y tus preferencias.</p>
+    <p>Estas son algunas situaciones habituales en las que muchas personas consultan para cuidarse, relajarse y mantener un hábito de bienestar.</p>
+    <ul class="indicado-list">
+      <li>Tensión en espalda, zona lumbar o cervical</li>
+      <li>Sobrecarga muscular por deporte o trabajo</li>
+      <li>Estrés, nerviosismo o dificultad para descansar</li>
+      <li>Necesidad de relajación y cuidado corporal</li>
+      <li>Bienestar y mantenimiento preventivo</li>
+    </ul>
+  </div>
+  <div class="indicado-cards">
+    <div class="ind-card">
+      <div class="ind-card-icon">💪</div>
+      <div class="ind-card-title">Físico &amp; Muscular</div>
+      <div class="ind-card-desc">Contracturas, tensiones y descarga muscular tras deporte o trabajo.</div>
+    </div>
+    <div class="ind-card">
+      <div class="ind-card-icon">🧠</div>
+      <div class="ind-card-title">Mental &amp; Emocional</div>
+      <div class="ind-card-desc">Estrés, nerviosismo, cansancio y necesidad de desconexión.</div>
+    </div>
+    <div class="ind-card">
+      <div class="ind-card-icon">⚡</div>
+      <div class="ind-card-title">Energético</div>
+      <div class="ind-card-desc">Sesiones energéticas orientadas a la relajación y el equilibrio personal.</div>
+    </div>
+    <div class="ind-card">
+      <div class="ind-card-icon">🏃</div>
+      <div class="ind-card-title">Deportivo</div>
+      <div class="ind-card-desc">Descarga, preparación y cuidado muscular ligado al entrenamiento.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios" id="servicios">
+  <div class="section-tag">Técnicas de masaje</div>
+  <h2 class="section-title">Todo lo que necesitas<br>para tu <em>bienestar</em></h2>
+  <p class="servicios-intro">Ofrezco tratamientos físicos y energéticos adaptados a cada persona. Cada técnica responde a una necesidad concreta, y cada sesión se ajusta a tu momento.</p>
+  <div class="servicios-grid">
+    <div class="servicio-card">
+      <div class="srv-num">01</div>
+      <div class="srv-title">Quiromasaje</div>
+      <div class="srv-desc">Técnica manual mediante presiones, fricciones y estiramientos para trabajar tensión muscular y movilidad.</div>
+      <span class="srv-tag">Físico</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">02</div>
+      <div class="srv-title">Masaje Deportivo</div>
+      <div class="srv-desc">Maniobras enfocadas en grupos musculares para descargar tensión acumulada por entrenamiento o actividad física.</div>
+      <span class="srv-tag">Deportivo</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">03</div>
+      <div class="srv-title">Masaje Tailandés</div>
+      <div class="srv-desc">Técnica tradicional tailandesa influida por meditación, yoga, shiatsu y tui-na. Basada en movilidad, presión y equilibrio corporal.</div>
+      <span class="srv-tag">Oriental</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">04</div>
+      <div class="srv-title">Shiatsu</div>
+      <div class="srv-desc">Digitopresión japonesa que trabaja puntos y recorridos corporales para favorecer relajación y equilibrio.</div>
+      <span class="srv-tag">Japonés</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">05</div>
+      <div class="srv-title">Reiki</div>
+      <div class="srv-desc">Sesión energética mediante imposición de manos, orientada a la calma, la presencia y el equilibrio personal.</div>
+      <span class="srv-tag">Energético</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">06</div>
+      <div class="srv-title">Tui-Na "Masaje Chino"</div>
+      <div class="srv-desc">Trabajo manual inspirado en la tradición china, con presiones y movilizaciones sobre brazos, piernas y espalda.</div>
+      <span class="srv-tag">Chino</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">07</div>
+      <div class="srv-title">Reequilibrio Energético</div>
+      <div class="srv-desc">Sesión enfocada en relajación profunda, escucha corporal y sensación de equilibrio interior.</div>
+      <span class="srv-tag">Energético</span>
+    </div>
+    <div class="servicio-card">
+      <div class="srv-num">08</div>
+      <div class="srv-title">Balance Neuro Energético</div>
+      <div class="srv-desc">Técnica de acompañamiento corporal y energético para explorar tensiones y favorecer una respuesta de equilibrio.</div>
+      <span class="srv-tag">Avanzado</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="precios" id="precios">
+  <div class="section-tag">Tarifas</div>
+  <h2 class="section-title">Precios <em>transparentes</em>,<br>sin sorpresas</h2>
+  <p class="precios-intro">Tarifas claras para que puedas elegir la sesión que mejor se adapta a ti. Todos los tratamientos, físicos y energéticos, al mismo precio.</p>
+  <div class="precios-wrap">
+    <div class="precio-cards">
+      <div class="precio-card">
+        <div>
+          <div class="precio-card-label">Sesión</div>
+          <div class="precio-card-time">30 minutos</div>
+        </div>
+        <div class="precio-amount">35 <span>€</span></div>
+      </div>
+      <div class="precio-card featured">
+        <div>
+          <div class="precio-card-label">Sesión</div>
+          <div class="precio-card-time">45 minutos</div>
+        </div>
+        <div class="precio-amount">39 <span>€</span></div>
+        <div class="precio-badge">Popular</div>
+      </div>
+      <div class="precio-card">
+        <div>
+          <div class="precio-card-label">Sesión completa</div>
+          <div class="precio-card-time">60 minutos</div>
+        </div>
+        <div class="precio-amount">45 <span>€</span></div>
+      </div>
+      <div class="domicilio-note">
+        <strong>Servicio a domicilio:</strong> Incremento de +10 € en Alella/Masnou.<br>
+        <strong>Barcelona domicilio:</strong> Incremento de +20 €.
+      </div>
+    </div>
+    <div class="bonos-section">
+      <div class="bonos-title">Bonos de ahorro</div>
+      <div class="bonos-sub">5 sesiones a precio reducido para sesiones de seguimiento.</div>
+      <div class="bono-item">
+        <div>
+          <div class="bono-name">Bono 5 × 30 min</div>
+          <div class="bono-detail">5 sesiones de media hora</div>
+        </div>
+        <div class="bono-price">142 €</div>
+      </div>
+      <div class="bono-item">
+        <div>
+          <div class="bono-name">Bono 5 × 45 min</div>
+          <div class="bono-detail">5 sesiones de 45 minutos</div>
+        </div>
+        <div class="bono-price">156 €</div>
+      </div>
+      <div class="bono-item">
+        <div>
+          <div class="bono-name">Bono 5 × 60 min</div>
+          <div class="bono-detail">5 sesiones de una hora completa</div>
+        </div>
+        <div class="bono-price">182 €</div>
+      </div>
+      <div style="margin-top: 36px;">
+        <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20consultar%20disponibilidad%20para%20una%20sesi%C3%B3n." target="_blank" class="btn-primary" style="width:100%; justify-content:center;">Consultar disponibilidad</a>
+      </div>
+      <div class="horario-note" id="horario">
+        <h3>Horario y disponibilidad</h3>
+        <p>Solo con cita previa. El horario es variable según disponibilidad, por eso conviene consultar por WhatsApp o teléfono antes de desplazarte.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIONES -->
+<section class="ubicaciones" id="ubicaciones">
+  <div class="section-tag">Dónde encontrarme</div>
+  <h2 class="section-title">Dos zonas de atención,<br><em>Barcelona y Maresme</em></h2>
+  <div class="ubic-grid">
+    <div class="ubic-card">
+      <div class="ubic-icon">🌊</div>
+      <div class="ubic-name">Alella / Masnou</div>
+      <div class="ubic-addr">Zona Alella / Masnou<br>Maresme</div>
+      <div class="ubic-extra">Disponible a domicilio en la zona (+10 €)</div>
+    </div>
+    <div class="ubic-card">
+      <div class="ubic-icon">🏛️</div>
+      <div class="ubic-name">Barcelona / Sagrada Família</div>
+      <div class="ubic-addr">Carrer Sardenya 326, entresuelo 3<br>08025 Barcelona<br><a href="http://www.centresagradafamilia.com" target="_blank" style="color:var(--terra); font-size:0.82rem;">centresagradafamilia.com</a></div>
+      <div class="ubic-extra">Servicio a domicilio en Barcelona disponible (+20 €)</div>
+    </div>
+  </div>
+</section>
+
+<!-- PERFIL -->
+<section class="perfil" id="perfil">
+  <div class="perfil-visual">
+    <div class="perfil-visual-pattern"></div>
+    <div class="perfil-visual-inner">
+      <div class="perfil-visual-name">Manuel<br>Domínguez</div>
+      <div class="perfil-visual-role">Masajista Terapeuta · Barcelona</div>
+      <div class="perfil-visual-badge">✦ Más de 10 años de experiencia</div>
+    </div>
+  </div>
+  <div class="perfil-text">
+    <div class="section-tag">El terapeuta</div>
+    <h2 class="section-title">Manuel<br><em>Domínguez</em></h2>
+    <p>Con más de una década de experiencia, Manuel combina técnicas de masaje manual occidental con disciplinas orientales y terapias energéticas para ofrecer sesiones de bienestar adaptadas.</p>
+    <p>Su enfoque integrador le permite elegir las maniobras más adecuadas para cada caso: desde una sobrecarga concreta hasta una sesión orientada a la relajación y el equilibrio. Cada persona es única; cada sesión, también.</p>
+    <ul class="perfil-features">
+      <li><span class="feat-dot"></span>Especialista en terapias físicas y energéticas</li>
+      <li><span class="feat-dot"></span>Tratamientos adaptados a cada persona</li>
+      <li><span class="feat-dot"></span>Servicio en consulta y a domicilio</li>
+      <li><span class="feat-dot"></span>Disponible en Barcelona y Maresme</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-tag">Preguntas frecuentes</div>
+  <h2 class="section-title">Lo que sueles <em>preguntarme</em></h2>
+  <div class="faq-grid">
+    <div class="faq-item">
+      <div class="faq-q">¿Cómo sé qué tipo de masaje necesito?</div>
+      <div class="faq-a">No te preocupes: antes de empezar comentamos qué necesitas y qué buscas. Manuel adapta las técnicas más apropiadas para tu caso concreto.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Venís a domicilio?</div>
+      <div class="faq-a">Sí, tanto en la zona de Alella/Masnou (+10 €) como en Barcelona ciudad (+20 €). Pregunta disponibilidad al reservar tu cita.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Los tratamientos energéticos y físicos tienen el mismo precio?</div>
+      <div class="faq-a">Sí. Quiromasaje, Reiki, Shiatsu, Tui-Na o Balance Neuro Energético tienen la misma tarifa: 35, 39 o 45 € según la duración.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Qué incluye el bono de 5 sesiones?</div>
+      <div class="faq-a">5 sesiones del mismo tipo y duración a precio reducido. Son perfectos si quieres seguir un tratamiento continuado y ahorrar a la vez. Caducan en 6 meses.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Con qué antelación debo reservar?</div>
+      <div class="faq-a">Las sesiones son solo con cita previa y el horario varía según disponibilidad. Lo más rápido es escribir por WhatsApp o llamar al 600 756 686.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Qué ropa debo llevar?</div>
+      <div class="faq-a">Para la mayoría de masajes se trabaja directamente sobre la piel. Para el Tui-Na se puede trabajar con ropa cómoda. En cualquier caso, Manuel te indicará lo más adecuado.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div>
+    <div class="section-tag">Reserva tu sesión</div>
+    <h2 class="section-title">Hablamos<br>sin <em>compromiso</em></h2>
+    <p class="contacto-desc">Cuéntame qué necesitas y buscamos la sesión que más te convenga. Solo con cita previa y horario variable según disponibilidad.</p>
+    <div class="contacto-methods">
+      <a href="tel:600756686" class="contact-method">
+        <div class="contact-method-icon">📞</div>
+        <div>
+          <div class="contact-method-label">Teléfono</div>
+          <div class="contact-method-value">600 756 686</div>
+        </div>
+      </a>
+      <a href="mailto:masajistamanu@gmail.com" class="contact-method">
+        <div class="contact-method-icon">✉️</div>
+        <div>
+          <div class="contact-method-label">Email</div>
+          <div class="contact-method-value">masajistamanu@gmail.com</div>
+        </div>
+      </a>
+      <a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20sesi%C3%B3n." target="_blank" class="contact-method">
+        <div class="contact-method-icon">💬</div>
+        <div>
+          <div class="contact-method-label">WhatsApp</div>
+          <div class="contact-method-value">Escríbeme directamente</div>
+        </div>
+      </a>
+    </div>
+  </div>
+  <form class="contacto-form" id="contact-form">
+    <div class="form-title">Solicita tu cita</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label class="form-label" for="nombre">Nombre</label>
+        <input class="form-input" id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="telefono">Teléfono</label>
+        <input class="form-input" id="telefono" name="telefono" type="tel" placeholder="600 000 000" required>
+      </div>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="email">Email</label>
+      <input class="form-input" id="email" name="email" type="email" placeholder="tu@email.com">
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="tratamiento">Tipo de tratamiento</label>
+      <select class="form-select" id="tratamiento" name="tratamiento" required>
+        <option value="">Selecciona el tratamiento</option>
+        <option>Quiromasaje</option>
+        <option>Masaje Deportivo</option>
+        <option>Masaje Tailandés</option>
+        <option>Shiatsu</option>
+        <option>Reiki</option>
+        <option>Tui-Na (Masaje Chino)</option>
+        <option>Reequilibrio Energético Integral</option>
+        <option>Balance Neuro Energético</option>
+        <option>No lo sé, que me asesore Manu</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label" for="mensaje">Cuéntame más</label>
+      <textarea class="form-textarea" id="mensaje" name="mensaje" placeholder="Describe brevemente qué tipo de sesión buscas..."></textarea>
+    </div>
+    <button class="form-submit" type="submit">Enviar por WhatsApp</button>
+    <div class="form-note">Al enviar se abrirá WhatsApp con tu consulta preparada. Tus datos solo se usarán para gestionar tu solicitud.</div>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-brand-name">Masajista <span>Manu</span></div>
+    <p class="footer-brand-desc">Terapia manual y energética en Barcelona y Maresme. Masajes adaptados a cada persona, con vocación de servicio y rigor técnico.</p>
+  </div>
+  <div>
+    <div class="footer-col-title">Servicios</div>
+    <ul class="footer-links">
+      <li><a href="#servicios">Quiromasaje</a></li>
+      <li><a href="#servicios">Masaje Deportivo</a></li>
+      <li><a href="#servicios">Masaje Tailandés</a></li>
+      <li><a href="#servicios">Shiatsu</a></li>
+      <li><a href="#servicios">Reiki</a></li>
+      <li><a href="#servicios">Tui-Na</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-col-title">Ubicación</div>
+    <ul class="footer-links">
+      <li><a href="#ubicaciones">Alella / Masnou</a></li>
+      <li><a href="#ubicaciones">Centre Sagrada Família</a></li>
+      <li><a href="#ubicaciones">Servicio a domicilio</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-col-title">Contacto</div>
+    <ul class="footer-links">
+      <li><a href="tel:600756686">600 756 686</a></li>
+      <li><a href="mailto:masajistamanu@gmail.com">masajistamanu@gmail.com</a></li>
+      <li><a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20cita." target="_blank">WhatsApp</a></li>
+      <li><a href="#precios">Ver precios</a></li>
+      <li><a href="#contacto">Reservar cita</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-col-title">Legal</div>
+    <ul class="footer-links">
+      <li><a href="#aviso-legal">Aviso legal</a></li>
+      <li><a href="#privacidad">Política de privacidad</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">
+  <span class="footer-copy">© 2025 Manuel Domínguez Masajista · Todos los derechos reservados.</span>
+  <span class="footer-copy">Barcelona · Alella · Masnou</span>
+</div>
+<div class="legal-mini">
+  <div id="aviso-legal">
+    <h2>Aviso legal</h2>
+    <p>Información comercial de Manuel Domínguez, Masajista Manu. Servicios de masaje y bienestar con cita previa en Barcelona, Sagrada Família, Alella/Masnou y Maresme.</p>
+  </div>
+  <div id="privacidad">
+    <h2>Política de privacidad</h2>
+    <p>Los datos enviados por teléfono, email o WhatsApp se utilizan únicamente para responder a la consulta y gestionar la cita solicitada.</p>
+  </div>
+</div>
+
+<!-- WhatsApp flotante -->
+<a href="https://wa.me/34600756686?text=Hola%20Manu%2C%20quiero%20reservar%20una%20sesi%C3%B3n." class="wa-float" target="_blank" title="WhatsApp">💬</a>
+
+<script>
+  const contactForm = document.getElementById('contact-form');
+
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const data = new FormData(contactForm);
+    const message = [
+      'Hola Manu, quiero solicitar una cita.',
+      '',
+      `Nombre: ${data.get('nombre') || '-'}`,
+      `Teléfono: ${data.get('telefono') || '-'}`,
+      `Email: ${data.get('email') || '-'}`,
+      `Tratamiento: ${data.get('tratamiento') || '-'}`,
+      `Mensaje: ${data.get('mensaje') || '-'}`
+    ].join('\n');
+
+    window.open(`https://wa.me/34600756686?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+  });
+</script>
+
+</body>
+</html>
